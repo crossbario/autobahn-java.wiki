@@ -1,3 +1,14 @@
+# Max Comfort
+
+```java
+public <T> CompletableFuture<T> call(String procedure,
+                                     TypeReference<T> resultType,
+                                     CallOptions options,
+                                     Object args)
+```
+
+
+
 # Single positional returns
 
 ## ISession
