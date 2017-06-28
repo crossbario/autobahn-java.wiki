@@ -41,22 +41,22 @@ session.call("com.example.get_persons_by_department", null, null, resultType, nu
 
 ```java
 public <T1, T2> CompletableFuture<TupleOf2<T1, T2>> call(
-                   String procedure,
-                   List<Object> args,
-                   Map<String, Object> kwargs,
-                   TupleOf2<TypeReference<T1>, TypeReference<T2>> resultTypes,
-                   CallOptions options)
+          String procedure,
+          List<Object> args,
+          Map<String, Object> kwargs,
+          TupleOf2<TypeReference<T1>, TypeReference<T2>> resultTypes,
+          CallOptions options)
 ```
 
 ### 3-tuple
 
 ```java
-public <T1, T2, T3> CompletableFuture<TupleOf3<T1, T2>> call(
-                   String procedure,
-                   List<Object> args,
-                   Map<String, Object> kwargs,
-                   TupleOf3<TypeReference<T1>, TypeReference<T2>, TypeReference<T3>> resultTypes,
-                   CallOptions options)
+public <T1, T2, T3> CompletableFuture<TupleOf3<T1, T2, T3>> call(
+          String procedure,
+          List<Object> args,
+          Map<String, Object> kwargs,
+          TupleOf3<TypeReference<T1>, TypeReference<T2>, TypeReference<T3>> resultTypes,
+          CallOptions options)
 ```
 
 ### 4-tuple
