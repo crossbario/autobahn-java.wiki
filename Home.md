@@ -37,14 +37,31 @@ session.call("com.example.get_persons_by_department", null, null, resultType, nu
 
 ## ISession
 
+### 2-tuple
+
 ```java
-public <T1, T2> CompletableFuture<Tuple<T1, T2>> call(
+public <T1, T2> CompletableFuture<TupleOf2<T1, T2>> call(
                    String procedure,
                    List<Object> args,
                    Map<String, Object> kwargs,
-                   Tuple<TypeReference<T1>, TypeReference<T2> resultTypes,
+                   TupleOf2<TypeReference<T1>, TypeReference<T2>> resultTypes,
                    CallOptions options)
 ```
+
+### 3-tuple
+
+```java
+public <T1, T2, T3> CompletableFuture<TupleOf3<T1, T2>> call(
+                   String procedure,
+                   List<Object> args,
+                   Map<String, Object> kwargs,
+                   TupleOf3<TypeReference<T1>, TypeReference<T2>, TypeReference<T3>> resultTypes,
+                   CallOptions options)
+```
+
+### 4-tuple
+
+and so forth. gets boring.
 
 ---
 
