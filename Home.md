@@ -23,14 +23,14 @@ session.call("com.example.get_person", null, null, resultType, null);
 
 ```java
 TypeReference resultType = new TypeReference<List<Person>>() {};
-session.call("com.example.get_person", null, null, resultType, null);
+session.call("com.example.get_persons", null, null, resultType, null);
 ```
 
 3. `com.example.get_persons_by_department`: returns a single positional result (`args[0]`), which is a _map_ of strings (department name) to _lists_ of complex objects of type Person
 
 ```java
 TypeReference resultType = new TypeReference<Map<String, List<Person>>>() {};
-session.call("com.example.get_person", null, null, resultType, null);
+session.call("com.example.get_persons_by_department", null, null, resultType, null);
 ```
 
 ---
