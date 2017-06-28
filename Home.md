@@ -68,7 +68,9 @@ and so forth. gets boring.
 1. `com.example.get_foo`: returns a 3-positional result (`args[0:2]`), with the first two being of type float, and the last one being of complex type Person
 
 ```java
-TupleOf3<TypeReference<Float>, TypeReference<Float>, TypeReference<Person>> resultTypes = new ???;
+TupleOf3<TypeReference<Float>,
+         TypeReference<Float>,
+         TypeReference<Person>> resultTypes = new ???;
 session.call("com.example.get_foo", null, null, resultTypes, null);
 ```
 
