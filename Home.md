@@ -1,10 +1,14 @@
 # Max Comfort
 
+The following will only allow to call procedures that take positional arguments (only), and return nothing or a single positional result.
+
+However, for such situations, it provides full POJO auto-mapping.
+
 ```java
 public <T> CompletableFuture<T> call(String procedure,
                                      TypeReference<T> resultType,
                                      CallOptions options,
-                                     Object args)
+                                     Object... args)
 ```
 
 
