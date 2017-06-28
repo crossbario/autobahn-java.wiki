@@ -38,11 +38,12 @@ session.call("com.example.get_persons_by_department", null, null, resultType, nu
 ## ISession
 
 ```java
-public <T1, T2> CompletableFuture<Tuple<T1, T2>> call(String procedure,
-                                                      List<Object> args,
-                                                      Map<String, Object> kwargs,
-                                                      Tuple<TypeReference<T1>, TypeReference<T2> resultTypes,
-                                                      CallOptions options)
+public <T1, T2> CompletableFuture<Tuple<T1, T2>> call(
+                   String procedure,
+                   List<Object> args,
+                   Map<String, Object> kwargs,
+                   Tuple<TypeReference<T1>, TypeReference<T2> resultTypes,
+                   CallOptions options)
 ```
 
 ---
