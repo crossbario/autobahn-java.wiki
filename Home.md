@@ -63,29 +63,13 @@ public <T1, T2, T3> CompletableFuture<TupleOf3<T1, T2, T3>> call(
 
 and so forth. gets boring.
 
----
+## Procedure Call Examples
 
-4. `com.example.get_position`: returns a 3-positional result (`args[0:2]`), with each element of type float
-
-5. `com.example.get_kw_position`: returns a keywork-based result `kwargs['x'], kwargs['y'], kwargs['z']` with each being a float
-
-
-
-# Calls
-
-1.
+1. `com.example.get_foo`: returns a 3-positional result (`args[0:2]`), with the first two being of type float, and the last one being of complex type Person
 
 ```java
-TypeReference result_type = new TypeReference<List<Integer>>() {};
-session.call("com.example.get_person", null, null, new TypeReference<Person>, null);
+TupleOf3<TypeReference<Float>, TypeReference<Float>, TypeReference<Person>> resultTypes = new ???;
+session.call("com.example.get_foo", null, null, resultTypes, null);
 ```
 
-4.
-
-```java
-List<TypeReference> result_args_types = new ArrayList<>();
-result_args_types.add(new TypeReference<Float>() {});
-result_args_types.add(new TypeReference<Float>() {});
-result_args_types.add(new TypeReference<Float>() {});
-session.call("com.example.get_person", null, null, result_args_types, null, null);
-```
+This would return a `CompletableFuture<TupleOf3<Float, Float, Person>>`.
