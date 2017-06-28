@@ -1,6 +1,6 @@
-# ISession
+# Single positional returns
 
-This overload should work for all cases with a single positional result?
+## ISession
 
 ```java
 public <T> CompletableFuture<T> call(String procedure,
@@ -10,7 +10,7 @@ public <T> CompletableFuture<T> call(String procedure,
                                      CallOptions options)
 ```
 
-# Procedure Call Examples
+## Procedure Call Examples
 
 1. `com.example.get_person`: returns a single positional result (`args[0]`) of "complex type Person".
 
@@ -31,6 +31,18 @@ session.call("com.example.get_persons", null, null, resultType, null);
 ```java
 TypeReference resultType = new TypeReference<Map<String, List<Person>>>() {};
 session.call("com.example.get_persons_by_department", null, null, resultType, null);
+```
+
+# Multi-positional returns
+
+## ISession
+
+```java
+public <T1, T2> CompletableFuture<Tuple<T1, T2>> call(String procedure,
+                                                      List<Object> args,
+                                                      Map<String, Object> kwargs,
+                                                      Tuple<TypeReference<T1>, TypeReference<T2> resultTypes,
+                                                      CallOptions options)
 ```
 
 ---
