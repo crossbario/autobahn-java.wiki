@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 # Max Comfort
 
 The following will only allow to call procedures that take positional arguments (only), and return nothing or a single positional result.
